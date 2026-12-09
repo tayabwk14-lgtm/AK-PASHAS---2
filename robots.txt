@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://tayabwk14-lgtm.github.io/AK-PASHAS---2/sitemap.xml
