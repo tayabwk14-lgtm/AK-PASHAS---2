@@ -1,0 +1,10 @@
+AK PASHAS – ORIGINAL THEME RESTORATION PACKAGE
+
+1. Extract this ZIP.
+2. Double-click RESTORE-ORIGINAL-WEBSITE.html to open in Chrome.
+3. Click Get original from GitHub. If automatic retrieval fails, use the link in the tool to download the original index.html, then choose that file in the tool.
+4. Preview and check the original logo and theme. Click Download index.html.
+5. Upload only the generated index.html to https://github.com/tayabwk14-lgtm/AK-PASHAS---2/upload/main and commit.
+6. After deployment, open https://tayabwk14-lgtm.github.io/AK-PASHAS---2/ and press Ctrl+F5.
+
+This is a restoration utility, not an upload-ready copy of the original website. The original source could not be retrieved in the authoring environment. The tool fetches the first historical index.html when run in your browser, or uses your downloaded copy. Review the result: photo/logo detection and contact replacements depend on the original HTML structure. Any logo assets external to index.html must remain available in the repository. The preview may not resolve relative assets until published. No original content or theme has been fabricated.
